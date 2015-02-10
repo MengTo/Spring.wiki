@@ -1,5 +1,3 @@
-# CHANGELOG for Spring
-
 ## 1.0.1 [2015.02.10]
 
 ### Fixed
